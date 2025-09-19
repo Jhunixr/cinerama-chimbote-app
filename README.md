@@ -43,3 +43,39 @@ mvn install
 ```bash
 mvn spring-boot:run
 ```
+
+## Flujo de Trabajo Git
+
+### Ramas
+- `main`: Rama principal de producción
+- `develop`: Rama de desarrollo principal
+- `feature/*`: Ramas de características
+  - `feature/auth`: Sistema de autenticación
+  - `feature/tickets`: Gestión de boletos
+  - `feature/products`: Gestión de productos
+
+### Proceso de Desarrollo
+1. Crear rama feature desde develop
+```bash
+git checkout develop
+git checkout -b feature/nueva-caracteristica
+```
+
+2. Realizar cambios y commits
+```bash
+git add .
+git commit -m "tipo: descripción del cambio"
+```
+
+3. Subir cambios y crear Pull Request
+```bash
+git push origin feature/nueva-caracteristica
+```
+
+### Convenciones de Commits
+- `feat`: Nueva característica
+- `fix`: Corrección de bug
+- `docs`: Cambios en documentación
+- `style`: Cambios de formato
+- `refactor`: Refactorización de código
+- `test`: Añadir/modificar tests
