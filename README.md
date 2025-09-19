@@ -5,9 +5,9 @@ Sistema de gestión integral para cines que permite la administración de salas,
 
 ## Equipo
 - **Kylver** - Líder Técnico / Product Owner
-- **Alex** - Desarrollador Backend
+- **Estraver** - Desarrollador Backend
 - **Anthony** - Desarrollador Backend
-- **Estraver** - Frontend/UX
+- **Alex** - Frontend/UX
 - **Juan** - QA/DevOps
 
 ## Tecnologías
